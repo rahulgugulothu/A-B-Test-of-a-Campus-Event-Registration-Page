@@ -1,0 +1,8 @@
+Version A: 60/200 = 30.0%
+Version B: 78/200 = 39.0%
+Absolute improvement: +9.0 percentage points
+Relative improvement: +30.0%
+z = 1.893, two-sided p = 0.0583
+95% CI for difference: -0.3 to +18.3 points
+Result: not significant at alpha = 0.05
+Approx. visitors per group for 80% power: 437
